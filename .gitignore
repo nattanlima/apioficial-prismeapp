@@ -1,0 +1,14 @@
+# material interno de análise e trabalho (não publicar)
+extracao/
+.agents/
+
+# fontes e assets de trabalho
+Montserrat.ttf
+logo_canal.png
+logo_canal_circular.png
+logocrmbranco.png
+
+# temporários
+_t.js
+_tmp*
+skills-lock.json

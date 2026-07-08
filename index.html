@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.className += ' js';</script>
+<title>WhatsApp API vai custar R$ 0,0350 por mensagem · Prisme Sales</title>
+<meta name="description" content="A partir de 01/10/2026 a Meta cobra R$ 0,0350 por mensagem na API oficial do WhatsApp. Veja as datas, simule o custo da sua operação e monte o plano de ação.">
+<link rel="canonical" href="https://apioficial.prismeapp.com.br/">
+
+<meta property="og:title" content="O WhatsApp da sua operação vai ganhar um taxímetro em 2026">
+<meta property="og:description" content="R$ 0,0350 por mensagem enviada a partir de 01/10/2026. Regras, simulador de custo e plano de ação. Por Prisme Sales · Faz q Vende.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prisme Sales">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://apioficial.prismeapp.com.br/">
+<meta property="og:image" content="https://apioficial.prismeapp.com.br/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="R$ 0,0350 por mensagem enviada. WhatsApp Business API, vigência 01/10/2026. Prisme Sales e Faz q Vende.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="O WhatsApp da sua operação vai ganhar um taxímetro em 2026">
+<meta name="twitter:description" content="R$ 0,0350 por mensagem enviada a partir de 01/10/2026. Regras, simulador de custo e plano de ação.">
+<meta name="twitter:image" content="https://apioficial.prismeapp.com.br/preview.png">
+
+<meta name="theme-color" content="#050506">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   Deck Prisme Sales · Faz q Vende
+   Preto neutro · Montserrat Black nos títulos · verde Prisme.
+   ============================================================ */
+:root{
+  color-scheme: dark;
+
+  --bg:#050506;
+  --panel:#101012;
+  --panel-2:#0B0B0D;
+  --line:rgba(255,255,255,.10);
+  --line-2:rgba(255,255,255,.18);
+  --track:rgba(255,255,255,.35);
+  --text:#F5F5F7;
+  --dim:#86868B;
+  --accent:#2EC369;
+  --accent-dim:rgba(46,195,105,.14);
+  --on-accent:#04170C;
+  --risk:#FF6B5D;
+  --pill-bg:#F5F5F7;
+  --pill-text:#050506;
+
+  --sans:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI Variable Display','Segoe UI',system-ui,Roboto,'Helvetica Neue',sans-serif;
+  --display:'Montserrat',var(--sans);
+  --mono:ui-monospace,'SF Mono','Cascadia Code',Consolas,'Roboto Mono',monospace;
+
+  --t-hero:clamp(1.9rem, 4.6vw + .6rem, 4.1rem);
+  --t-h2:clamp(1.45rem, 3vw + .5rem, 2.9rem);
+  --t-giant:clamp(3rem, 10.5vw, 7.6rem);
+  --t-big:clamp(1.9rem, 4.6vw, 3.3rem);
+  --t-lede:clamp(1.02rem, .9vw + .85rem, 1.35rem);
+
+  --ease:cubic-bezier(.16,1,.3,1);
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --hud-top:60px;
+  --hud-bottom:76px;
+  --pad-x:clamp(1rem,3vw,2rem);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:var(--sans);font-size:17px;line-height:1.6;
+  overflow:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;height:auto}
+a{color:var(--text)}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+h1,h2,h3{font-family:var(--display);font-weight:900;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.dim{color:var(--dim)}
+.green{color:var(--accent)}
+.lede{font-size:var(--t-lede);line-height:1.5;color:var(--dim);max-width:56ch;text-wrap:pretty}
+
+.kicker{
+  font-family:var(--mono);font-size:.75rem;font-weight:500;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--dim);
+  display:inline-flex;align-items:center;gap:.6rem;
+}
+.kicker::before{content:"";width:.55rem;height:.55rem;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 65%,65% 100%,0 100%)}
+
+.icon{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:square;stroke-linejoin:miter;flex:none}
+
+/* ============ Fundo: gradiente em leve movimento ============ */
+.bgfx{
+  position:fixed;inset:-25%;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(42% 34% at 20% 25%, rgba(46,195,105,.13), transparent 68%),
+    radial-gradient(36% 30% at 78% 74%, rgba(46,195,105,.09), transparent 70%),
+    radial-gradient(28% 24% at 66% 12%, rgba(245,245,247,.05), transparent 70%);
+  animation:drift 32s ease-in-out infinite alternate;
+}
+@keyframes drift{
+  from{transform:translate3d(-2.5%,-2%,0) rotate(-1deg) scale(1)}
+  to{transform:translate3d(2.5%,2.2%,0) rotate(1deg) scale(1.08)}
+}
+@media (prefers-reduced-motion: reduce){ .bgfx{animation:none} }
+
+/* ============ Botões (pill) ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-height:48px;padding:.75rem 1.7rem;border-radius:980px;
+  font-family:var(--display);font-weight:800;font-size:.95rem;letter-spacing:0;
+  text-decoration:none;border:1px solid transparent;
+  transition:opacity .18s var(--ease),translate .18s var(--ease);
+}
+.btn:hover{opacity:.88}
+.btn:active{scale:.98}
+.btn-white{background:var(--pill-bg);color:var(--pill-text)}
+.btn-line{background:transparent;color:var(--text);border-color:var(--line-2)}
+
+/* ============ HUD ============ */
+.hud-top{
+  position:fixed;inset:0 0 auto 0;z-index:30;height:var(--hud-top);
+  display:flex;align-items:center;gap:1rem;
+  padding-top:env(safe-area-inset-top);
+  padding-left:max(var(--pad-x), env(safe-area-inset-left));
+  padding-right:max(var(--pad-x), env(safe-area-inset-right));
+}
+.hud-top .brand{display:flex;align-items:center;gap:.8rem;margin-right:auto}
+.hud-top .brand img.pr{height:28px;width:auto;display:block}
+.hud-top .brand img.ava{width:28px;height:28px;border-radius:980px}
+.hud-top .brand small{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.hud-top .btn{min-height:44px;padding:.4rem 1.15rem;font-size:.82rem}
+@media (max-width:29.99em){ .hud-top .brand small{display:none} }
+
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:31;transition:width .45s var(--ease)}
+@media (prefers-reduced-motion: reduce){ .progress{transition:none} }
+
+.hud-bottom{
+  position:fixed;inset:auto 0 0 0;z-index:30;height:var(--hud-bottom);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding-bottom:env(safe-area-inset-bottom);
+  padding-left:max(var(--pad-x), env(safe-area-inset-left));
+  padding-right:max(var(--pad-x), env(safe-area-inset-right));
+  pointer-events:none;
+}
+.hud-bottom > *{pointer-events:auto}
+.counter{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;color:var(--dim)}
+@media (max-width:23.99em){ .counter{display:none} }
+.socials{display:flex;gap:.4rem}
+.socials a{
+  width:44px;height:44px;border-radius:980px;display:grid;place-items:center;
+  color:var(--dim);text-decoration:none;
+  transition:color .18s var(--ease);
+}
+.socials a:hover{color:var(--text)}
+.navbtns{display:flex;gap:.6rem}
+.navbtns button{
+  width:46px;height:46px;border-radius:980px;
+  background:var(--panel);border:1px solid var(--line);color:var(--text);
+  display:grid;place-items:center;
+  transition:border-color .18s var(--ease),opacity .18s var(--ease);
+}
+.navbtns button:hover{border-color:var(--line-2)}
+.navbtns button:disabled{opacity:.3;cursor:default}
+
+/* ============ Slides ============ */
+.deck{position:fixed;inset:0;z-index:1}
+.slide{
+  position:absolute;inset:0;
+  padding:calc(var(--hud-top) + env(safe-area-inset-top)) 0 calc(var(--hud-bottom) + env(safe-area-inset-bottom));
+}
+.js .slide{
+  opacity:0;visibility:hidden;
+  transform:translateY(14px) scale(.985);
+  transition:opacity .5s var(--ease),transform .5s var(--ease),visibility 0s linear .5s;
+}
+.js .slide.active{
+  opacity:1;visibility:visible;transform:none;
+  transition:opacity .5s var(--ease),transform .5s var(--ease),visibility 0s;
+}
+.inner{
+  width:min(1120px,100%);height:100%;margin-inline:auto;
+  padding-top:clamp(.75rem,2vh,2rem);
+  padding-bottom:clamp(.75rem,2vh,2rem);
+  padding-left:max(clamp(1.25rem,4vw,2.5rem), env(safe-area-inset-left));
+  padding-right:max(clamp(1.25rem,4vw,2.5rem), env(safe-area-inset-right));
+  display:grid;align-content:center;gap:clamp(1rem,2.6vh,2rem);
+  overflow-y:auto;overscroll-behavior:contain;
+  scrollbar-width:thin;
+}
+.inner.center{justify-items:center;text-align:center}
+
+/* fallback sem JS: vira documento rolável */
+html:not(.js) body{overflow:auto}
+html:not(.js) .deck{position:static}
+html:not(.js) .slide{position:relative;min-height:100vh}
+html:not(.js) .hud-bottom,html:not(.js) .progress{display:none}
+
+/* cascata de entrada */
+.js [data-anim]{opacity:0}
+.js .slide.active [data-anim]{animation:rise .7s var(--ease) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  .js .slide{transition:opacity .01s, visibility 0s}
+  .js [data-anim]{opacity:1}
+  .js .slide.active [data-anim]{animation:none}
+}
+
+/* ============ Capa ============ */
+h1{font-size:var(--t-hero);max-width:20ch}
+.giant{font-family:var(--mono);font-weight:700;font-size:var(--t-giant);line-height:1;letter-spacing:-.03em}
+.giant-cap{font-family:var(--mono);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+
+/* ============ Blocos ============ */
+h2{font-size:var(--t-h2);max-width:26ch}
+
+.facts{list-style:none;display:grid;gap:.85rem;max-width:56ch;text-align:left}
+.facts li{display:flex;gap:.75rem;align-items:baseline;color:var(--dim);font-size:var(--t-lede)}
+.facts li .icon{translate:0 .25em;color:var(--accent)}
+.facts li b{color:var(--text);font-weight:600}
+
+.cards{display:grid;gap:1rem;width:100%;grid-template-columns:1fr}
+@media (min-width:48em){ .cards.c2{grid-template-columns:1fr 1fr} .cards.c3{grid-template-columns:repeat(3,1fr)} }
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  padding:clamp(1.1rem,2.5vw,1.6rem);
+  display:grid;gap:.55rem;align-content:start;text-align:left;
+}
+.card .label{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);display:flex;align-items:center;gap:.5rem}
+.card .value{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:700;font-size:var(--t-big);line-height:1.05;letter-spacing:-.02em}
+.card .value small{font-size:.4em;font-weight:500;color:var(--dim)}
+.card p{font-size:.92rem;color:var(--dim);line-height:1.5}
+.card.win{border-color:var(--accent)}
+.chip{display:inline-block;justify-self:start;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;padding:.14rem .5rem}
+.chip.free{background:var(--accent-dim);color:var(--accent)}
+.chip.new{background:var(--pill-bg);color:var(--pill-text)}
+.chip.warn{border:1px solid var(--risk);color:var(--risk)}
+
+/* ============ Phone ============ */
+.split{display:grid;gap:clamp(1.25rem,4vw,3rem);grid-template-columns:1fr;align-items:center;width:100%}
+@media (min-width:48em){ .split{grid-template-columns:1.1fr .9fr} }
+.split .copy{display:grid;gap:1.1rem;justify-items:start;text-align:left}
+.phone{
+  width:min(62vw,250px);margin-inline:auto;
+  aspect-ratio:9/17.5;
+  border-radius:36px;border:8px solid #1C1C1E;
+  background:var(--panel-2);overflow:hidden;position:relative;
+}
+.phone::before{content:"";position:absolute;width:74px;height:20px;border-radius:10px;background:#1C1C1E;top:8px;left:50%;translate:-50% 0;z-index:2}
+.chat{display:flex;flex-direction:column;height:100%;font-size:.78rem;line-height:1.45}
+.chat-head{display:flex;align-items:center;gap:.55rem;padding:2.4rem .8rem .6rem;border-bottom:1px solid var(--line)}
+.chat-head img{height:16px;width:auto}
+.chat-head b{font-size:.78rem;display:block;line-height:1.2;font-weight:600}
+.chat-head small{font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;color:var(--dim)}
+.chat-body{flex:1;display:flex;flex-direction:column;gap:.5rem;padding:.8rem;overflow:hidden}
+.bubble{max-width:84%;padding:.5rem .65rem;border-radius:12px;transform-origin:bottom left}
+.bubble.in{background:var(--panel);border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.bubble.out{background:var(--accent-dim);border:1px solid transparent;align-self:flex-end;transform-origin:bottom right;border-bottom-right-radius:4px}
+.brow{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:.3rem}
+.stamp{display:inline-block;font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.05em;border:1px solid var(--line-2);border-radius:4px;padding:.05rem .3rem;color:var(--dim)}
+.ticks{width:.9rem;height:.9rem;color:var(--accent)}
+.daychip{align-self:center;font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:.1rem .45rem}
+.chat-meter{display:flex;justify-content:space-between;align-items:center;padding:.55rem .8rem;border-top:1px solid var(--line);font-family:var(--mono);font-size:.66rem;color:var(--dim)}
+.chat-meter b{color:var(--text);display:inline-block}
+
+/* ===== animação do chat (cena de recebimento) ===== */
+.typing{display:none;gap:.28rem;align-items:center;padding:.6rem .7rem}
+.typing.show{display:inline-flex}
+.typing i{width:6px;height:6px;border-radius:980px;background:var(--dim);animation:typingDot 1.1s ease-in-out infinite}
+.typing i:nth-child(2){animation-delay:.15s}
+.typing i:nth-child(3){animation-delay:.3s}
+@keyframes typingDot{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-4px);opacity:1}}
+.js .chat.playing .bubble:not(.typing){opacity:0;transform:scale(.8) translateY(12px)}
+.js .chat.playing .bubble.show{animation:bubbleIn .4s var(--spring) both}
+@keyframes bubbleIn{from{opacity:0;transform:scale(.8) translateY(12px)}to{opacity:1;transform:none}}
+.js .chat.playing .brow{opacity:0}
+.js .chat.playing .brow.show{animation:stampIn .45s var(--spring) both}
+@keyframes stampIn{from{opacity:0;transform:scale(1.5) rotate(-5deg)}to{opacity:1;transform:none}}
+.chat-meter b.pop{animation:meterPop .4s var(--ease)}
+@keyframes meterPop{30%{transform:scale(1.12);color:var(--accent)}100%{transform:scale(1)}}
+.chat-body{transition:opacity .55s var(--ease)}
+.chat.cycling .chat-body{opacity:0}
+@media (prefers-reduced-motion: reduce){
+  .js .chat.playing .bubble:not(.typing){opacity:1;transform:none;animation:none}
+  .js .chat.playing .brow{opacity:1;animation:none}
+  .typing{display:none!important}
+}
+.tag-ex{position:absolute;top:36px;right:10px;z-index:3;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:var(--panel);border:1px solid var(--line-2);color:var(--dim);padding:.12rem .4rem;border-radius:4px}
+
+/* ============ Timeline ============ */
+.tl{display:grid;gap:1rem;width:100%;grid-template-columns:1fr}
+@media (min-width:48em){ .tl{grid-template-columns:repeat(5,1fr);gap:0} }
+.tl li{list-style:none;position:relative;padding:1rem 1rem 0 2.2rem;text-align:left}
+.tl li::before{content:"";position:absolute;left:.6rem;top:1.35rem;width:11px;height:11px;border-radius:980px;background:var(--dim)}
+.tl li.done::before{background:var(--accent)}
+.tl li.hot::before{background:var(--accent);box-shadow:0 0 0 6px var(--accent-dim)}
+.tl li::after{content:"";position:absolute;left:.6rem;top:2.6rem;bottom:-.4rem;width:1px;background:var(--line)}
+@media (min-width:48em){
+  .tl li{padding:2.2rem .9rem 0 0}
+  .tl li::before{left:0;top:.55rem}
+  .tl li::after{left:1.2rem;right:.4rem;top:.85rem;bottom:auto;width:auto;height:1px}
+  .tl li:last-child::after{display:none}
+}
+.tl .date{font-family:var(--mono);font-weight:700;font-size:1.02rem;display:block;letter-spacing:-.01em}
+.tl .what{font-size:.85rem;color:var(--dim);line-height:1.5;margin-top:.3rem}
+.tl .flag{display:inline-block;margin-left:.45rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--on-accent);border-radius:4px;padding:.08rem .35rem;vertical-align:.2em}
+
+/* ============ Formatos ============ */
+.formats{display:grid;gap:.75rem;width:100%;grid-template-columns:repeat(2,1fr)}
+@media (min-width:40em){ .formats{grid-template-columns:repeat(4,1fr)} }
+.formats div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;display:grid;gap:.3rem;justify-items:start;text-align:left}
+.formats .icon{width:20px;height:20px;color:var(--accent)}
+.formats b{font-size:.9rem;font-weight:600}
+.formats span{font-family:var(--mono);font-size:.72rem;color:var(--dim)}
+.foot-note{font-size:.9rem;color:var(--dim);max-width:56ch}
+.foot-note b{color:var(--text)}
+
+/* ============ Simulador ============ */
+.sim{display:grid;gap:clamp(1rem,3vw,2rem);grid-template-columns:1fr;width:100%}
+@media (min-width:56em){ .sim{grid-template-columns:1.05fr .95fr;align-items:start} }
+.sim-controls{display:grid;gap:1.4rem;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(1.1rem,2.5vw,1.6rem);text-align:left}
+.sim-field{display:grid;gap:.5rem}
+.sim-field .row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.sim-field label{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.sim-field output{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;touch-action:manipulation}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--track)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--track)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:980px;background:var(--accent);border:none;margin-top:-10px}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:980px;background:var(--accent);border:none}
+.presets{display:flex;flex-wrap:wrap;gap:.45rem}
+.presets button{
+  font-family:var(--mono);font-size:.75rem;min-height:44px;padding:.3rem .9rem;
+  border:1px solid var(--line);border-radius:980px;background:transparent;color:var(--dim);
+  transition:border-color .15s var(--ease),color .15s var(--ease);
+}
+.presets button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:700}
+.sim-note{font-size:.78rem;color:var(--dim);line-height:1.5}
+.sim-results{display:grid;gap:.75rem}
+.res{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;display:grid;gap:.1rem;text-align:left}
+.res .label{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.res .value{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:700;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.1;min-width:9ch}
+.res.hero-res{border-color:var(--accent)}
+.res.hero-res .value{color:var(--accent);font-size:clamp(2rem,5.5vw,3.4rem)}
+.res small{font-size:.78rem;color:var(--dim)}
+
+/* ============ Comparador / listas ============ */
+.strat ul{list-style:none;display:grid;gap:.5rem;font-size:.88rem}
+.strat li{display:flex;gap:.5rem;align-items:baseline;color:var(--dim);text-align:left}
+.strat li .icon{translate:0 .2em;color:var(--dim)}
+.strat li.ok{color:var(--text)}
+.strat li.ok .icon{color:var(--accent)}
+
+.route{width:100%;max-width:56rem;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.route-row{display:grid;grid-template-columns:1fr;gap:.1rem;padding:.85rem 1.2rem;border-bottom:1px solid var(--line);text-align:left}
+.route-row:last-child{border-bottom:none}
+.route-row:nth-child(odd){background:var(--panel-2)}
+@media (min-width:48em){ .route-row{grid-template-columns:1.5fr 1fr;align-items:center;gap:1rem} }
+.route-row .k{font-size:.95rem;font-weight:500}
+.route-row .v{font-family:var(--mono);font-size:.75rem;color:var(--dim)}
+.route-row .v b{color:var(--accent);font-weight:700}
+
+.todo{list-style:none;counter-reset:todo;display:grid;gap:.9rem;width:100%;grid-template-columns:1fr;text-align:left}
+@media (min-width:48em){ .todo{grid-template-columns:1fr 1fr;gap:1rem 2.5rem} }
+.todo li{counter-increment:todo;display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;border-top:1px solid var(--line);padding-top:.9rem}
+.todo li::before{content:counter(todo,decimal-leading-zero);font-family:var(--mono);font-weight:700;font-size:1.3rem;color:var(--accent);line-height:1.25}
+.todo b{font-family:var(--display);font-weight:800;display:block}
+.todo p{font-size:.85rem;color:var(--dim);line-height:1.5}
+
+/* ============ Recap / final ============ */
+.recap{width:100%;max-width:46rem;display:grid;gap:0;text-align:left}
+.recap div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.recap .k{font-family:var(--mono);font-weight:700;font-size:1.05rem;white-space:nowrap}
+.recap .v{font-size:.9rem;color:var(--dim);text-align:right;max-width:34ch}
+.actions{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:center}
+.legal{font-size:.72rem;color:var(--dim);max-width:64ch;line-height:1.5}
+.srcs{font-family:var(--mono);font-size:.68rem;color:var(--dim);letter-spacing:.04em}
+.srcs a{color:var(--dim)}
+</style>
+</head>
+<body>
+
+<div class="bgfx" aria-hidden="true"></div>
+
+<!-- Ícones do sistema (grid 24px, stroke 1.5, cap square) -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5 7.5 12l7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M3 4h18v11.5L17.5 19H8l-5 3V4ZM7 9.5h10M7 13h6"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><path d="M3 4h15l3 3v13H3V4Z"/><circle cx="8.5" cy="9.5" r="1.75"/><path d="m4.5 18 5-5 3 3 3.5-3.5L20 16"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9.5" y="3" width="5" height="10" rx="2.5"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><path d="M3 6h12l2 2v10H3V6Z"/><path d="m17 11 4-3v8l-4-3"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5V3ZM15 3v4h4M9 12h6M9 15.5h6"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6.5h2v2H4zM4 11h2v2H4zM4 15.5h2v2H4zM9.5 7.5H20M9.5 12H20M9.5 16.5H20"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 3a6.5 6.5 0 0 1 6.5 6.5C18.5 14 12 21 12 21S5.5 14 5.5 9.5A6.5 6.5 0 0 1 12 3Z"/><circle cx="12" cy="9.5" r="2"/></symbol>
+  <symbol id="i-sticker" viewBox="0 0 24 24"><path d="M4 4h16v10l-6 6H4V4ZM14 20v-6h6"/><path d="M8.5 9.5h.01M13.5 9.5h.01"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 13.5h5L10.5 21 19 10h-5.5L13 3Z"/></symbol>
+  <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 4h16v16H4V4ZM4 14h5l1.5 2.5h3L15 14h5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="m11.5 11.5 8-8M16 7l3 3M13.5 9.5l2.5 2.5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 6h16v14H4V6ZM4 10.5h16M8 3.5v4M16 3.5v4"/></symbol>
+  <symbol id="i-ticks" viewBox="0 0 24 24"><path d="m2.5 12.5 4 4L13 8.5M10.5 14.5l2 2L20 8.5"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.6 7.4h.01"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="M10.5 9.5 15 12l-4.5 2.5Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.7 2.4 2.7 14.6 0 17M12 3.5c-2.7 2.4-2.7 14.6 0 17"/></symbol>
+</svg>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<p class="sr-only" aria-live="polite" id="announcer"></p>
+
+<header class="hud-top">
+  <span class="brand" role="img" aria-label="Prisme Sales e Faz q Vende">
+    <img class="pr" src="logocrmbranco_trim.png" alt="">
+    <img class="ava" src="logo_canal_circular_512.png" alt="">
+    <small aria-hidden="true">Prisme Sales · Faz q Vende</small>
+  </span>
+  <a class="btn btn-line" data-link="whatsapp" href="https://wa.me/5524992592320?text=Quero%20preparar%20minha%20opera%C3%A7%C3%A3o%20de%20WhatsApp%20para%20a%20cobran%C3%A7a%20de%20outubro%2F2026." target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+<main class="deck" id="deck">
+
+  <!-- 01 · Capa -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="1 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim style="--d:.05s">WhatsApp Business API · vigência 01/10/2026</p>
+      <h1 data-anim style="--d:.15s">Seu funil de vendas no WhatsApp está prestes a ganhar um <span class="green">taxímetro</span>.</h1>
+      <p class="lede" data-anim style="--d:.3s">A Meta vai tarifar cada mensagem enviada pela API oficial: do primeiro “oi” do bot ao link de pagamento do vendedor.</p>
+      <div data-anim style="--d:.45s">
+        <div class="giant num" id="heroPrice">R$ 0,0350</div>
+        <p class="giant-cap">por mensagem enviada · tabela Brasil</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · Hoje -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="2 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>o modelo atual · até 30/09/2026</p>
+      <h2 data-anim style="--d:.12s">Hoje, responder cliente é de graça.</h2>
+      <div data-anim style="--d:.24s">
+        <div class="giant num">R$ 0,00</div>
+        <p class="giant-cap">dentro da janela de 24 horas</p>
+      </div>
+      <ul class="facts" data-anim style="--d:.36s">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Quando é o cliente quem puxa a conversa, cada resposta sai <b>de graça e em qualquer formato</b>: nenhum template a aprovar, nenhuma tarifa a pagar. Vale desde novembro de 2024.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Notificações de utilidade também saem sem custo <b>enquanto a janela está aberta</b>.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>O bot pode disparar dez mensagens seguidas no mesmo atendimento e <b>a conta não muda</b>.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 03 · A virada -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="3 de 15">
+    <div class="inner">
+      <div class="split">
+        <div class="copy">
+          <p class="kicker" data-anim>o novo jogo · a partir de 01/10/2026</p>
+          <h2 data-anim style="--d:.12s">A mesma conversa, agora com o taxímetro ligado.</h2>
+          <p class="lede" data-anim style="--d:.24s">O que hoje é resposta livre entra na categoria “serviço” e ganha tarifa a cada entrega: <b style="color:var(--text)">R$ 0,0350</b> por mensagem, com ou sem janela aberta, em qualquer volume.</p>
+          <ul class="facts" data-anim style="--d:.36s">
+            <li><svg class="icon" style="color:var(--dim)" aria-hidden="true"><use href="#i-x"/></svg><span>Bot e atendente pagam o mesmo. Não há distinção.</span></li>
+            <li><svg class="icon" style="color:var(--dim)" aria-hidden="true"><use href="#i-x"/></svg><span>Conta-se cada mensagem <b>entregue</b>, e não cada conversa.</span></li>
+          </ul>
+        </div>
+        <div data-anim style="--d:.3s">
+          <div class="phone" role="img" aria-label="Exemplo ilustrativo: conversa de venda em que cada mensagem enviada recebe tarifa de R$ 0,035; no exemplo, três mensagens enviadas somam R$ 0,105">
+            <span class="tag-ex">exemplo</span>
+            <div class="chat">
+              <div class="chat-head">
+                <img src="logocrmbranco_trim.png" alt="">
+                <div><b>Prisme · Vendas</b><small>API OFICIAL · PÓS 01/10/2026</small></div>
+              </div>
+              <div class="chat-body">
+                <span class="daychip">hoje</span>
+                <div class="bubble typing in" data-typing="0" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="bubble in" data-b="0">Oi! Vi o anúncio do tênis 42. Ainda tem em azul?</div>
+                <div class="bubble typing out" data-typing="1" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="bubble out" data-b="1">Tem sim, separei a última unidade pra você.<span class="brow"><span class="stamp num">R$ 0,035</span><svg class="ticks" aria-hidden="true"><use href="#i-ticks"/></svg></span></div>
+                <div class="bubble typing out" data-typing="2" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="bubble out" data-b="2">Fecho em até 10× sem juros. Te mando o link?<span class="brow"><span class="stamp num">R$ 0,035</span><svg class="ticks" aria-hidden="true"><use href="#i-ticks"/></svg></span></div>
+                <div class="bubble typing in" data-typing="3" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="bubble in" data-b="3">Manda!</div>
+                <div class="bubble typing out" data-typing="4" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="bubble out" data-b="4">prisme.app/pag/8231 (reservado por 30 min)<span class="brow"><span class="stamp num">R$ 0,035</span><svg class="ticks" aria-hidden="true"><use href="#i-ticks"/></svg></span></div>
+              </div>
+              <div class="chat-meter"><span>mensagens enviadas: <span id="mCount">3</span></span><b class="num" id="mTotal">R$ 0,105</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · Calendário -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="4 de 15">
+    <div class="inner">
+      <p class="kicker" data-anim>o calendário até outubro</p>
+      <h2 data-anim style="--d:.12s">Cinco datas que decidem o seu caixa.</h2>
+      <ol class="tl">
+        <li class="done" data-anim style="--d:.2s"><span class="date num">01/06/2026</span><p class="what">A Meta libera as APIs de migração de moeda: a troca para faturamento em reais pode ser feita por integração, sem processo manual.</p></li>
+        <li class="done" data-anim style="--d:.3s"><span class="date num">01/07/2026</span><p class="what">Toda conta nova aberta no Brasil passa a ser faturada em reais. Regra ativa.</p></li>
+        <li class="done" data-anim style="--d:.4s"><span class="date num">01/08/2026</span><p class="what">Estreia o medidor de tokens do Meta Business Agent: a IA nativa da Meta passa a custar US$ 2,00 a cada milhão de tokens processados.</p></li>
+        <li class="hot" data-anim style="--d:.5s"><span class="date num">01/10/2026<span class="flag">dia D</span></span><p class="what">Fim das respostas gratuitas. Toda mensagem enviada entra na fatura.</p></li>
+        <li data-anim style="--d:.6s"><span class="date num">30/06/2027</span><p class="what">Prazo final da migração para BRL. Depois dessa data, a Meta suspende os envios de quem não migrou.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 05 · Formatos -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="5 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>sem exceção por formato</p>
+      <h2 data-anim style="--d:.12s">Formato não muda o preço.</h2>
+      <div class="formats" data-anim style="--d:.24s">
+        <div><svg class="icon" aria-hidden="true"><use href="#i-msg"/></svg><b>Texto</b><span class="num">R$ 0,0350</span></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg><b>Foto</b><span class="num">R$ 0,0350</span></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><b>Áudio</b><span class="num">R$ 0,0350</span></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg><b>Vídeo</b><span class="num">R$ 0,0350</span></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg><b>Documento</b><span class="num">R$ 0,0350</span></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg><b>Lista / botões</b><span class="num">R$ 0,0350</span></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><b>Localização</b><span class="num">R$ 0,0350</span></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#i-sticker"/></svg><b>Figurinha</b><span class="num">R$ 0,0350</span></div>
+      </div>
+      <p class="foot-note" data-anim style="--d:.36s">Cada entrega vira um lançamento na fatura: um robô que abre a conversa, mostra as opções e confirma o pedido acabou de gerar <b>três débitos</b>, não um. E o áudio de dois minutos custa o mesmo que um “ok”.</p>
+    </div>
+  </section>
+
+  <!-- 06 · Simulador -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="6 de 15">
+    <div class="inner">
+      <p class="kicker" data-anim>o impacto no seu caixa</p>
+      <h2 data-anim style="--d:.12s">Faça a conta com os <span class="green">seus</span> números.</h2>
+      <div class="sim">
+        <div class="sim-controls" data-anim style="--d:.24s">
+          <div class="sim-field">
+            <div class="row"><label for="rMsgs">Envios por conversa</label><output id="outMsgs" for="rMsgs" class="num">6</output></div>
+            <input type="range" id="rMsgs" min="1" max="20" step="1" value="6" aria-describedby="simNote">
+          </div>
+          <div class="sim-field">
+            <div class="row"><label for="rVol">Conversas no mês</label><output id="outVol" for="rVol" class="num">10.000</output></div>
+            <input type="range" id="rVol" min="0" max="100" step="any" value="61" aria-describedby="simNote">
+            <div class="presets" role="group" aria-label="Volumes prontos">
+              <button type="button" data-preset="1000" aria-pressed="false">1 mil</button>
+              <button type="button" data-preset="10000" aria-pressed="true">10 mil</button>
+              <button type="button" data-preset="50000" aria-pressed="false">50 mil</button>
+              <button type="button" data-preset="100000" aria-pressed="false">100 mil</button>
+            </div>
+          </div>
+          <p class="sim-note" id="simNote">Cálculo: envios × R$ 0,0350 × conversas no mês. Tarifa de serviço da tabela pública da Meta para o Brasil. Simulação educativa, sem impostos ou custo de plataforma.</p>
+        </div>
+        <div class="sim-results" data-anim style="--d:.36s">
+          <div class="res"><span class="label">Custo por conversa</span><span class="value num" id="outAtd">R$ 0,21</span></div>
+          <div class="res hero-res"><span class="label">Custo por mês</span><span class="value num" id="outMes">R$ 2.100</span><small>que hoje é R$ 0</small></div>
+          <div class="res"><span class="label">Custo por ano</span><span class="value num" id="outAno">R$ 25.200</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · Utility -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="7 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>não é só o atendimento</p>
+      <h2 data-anim style="--d:.12s">As notificações de pedido também entram na conta.</h2>
+      <p class="lede" data-anim style="--d:.2s">Confirmação de compra, aviso de entrega, lembrete de pagamento: os templates de utilidade que hoje saem sem custo com a janela aberta passam a ser tarifados sempre.</p>
+      <div class="cards c2" data-anim style="--d:.32s">
+        <div class="card">
+          <span class="chip free">até 30/09/2026</span>
+          <span class="value num">R$ 0,00<small> com janela aberta</small></span>
+          <p>Pedido confirmado, nota emitida, código de rastreio: tudo dentro da janela de 24h, sem custo.</p>
+        </div>
+        <div class="card">
+          <span class="chip new">de 01/10/2026 em diante</span>
+          <span class="value num">tarifada<small> sempre</small></span>
+          <p>A mesma notificação passa a ser cobrada com ou sem janela aberta. Os degraus de desconto por volume da utilidade continuam valendo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 · IA da Meta -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="8 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>a terceira cobrança</p>
+      <h2 data-anim style="--d:.12s">A IA da Meta virou um medidor à parte.</h2>
+      <p class="lede" data-anim style="--d:.2s">Desde 01/08/2026, o Meta Business Agent é medido como modelo de linguagem: paga-se pelo processamento, token a token.</p>
+      <div class="cards c3" data-anim style="--d:.32s">
+        <div class="card">
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg> Tarifa global</span>
+          <span class="value num">US$ 2,00<small> /1M tokens</small></span>
+          <p>Preço único em dólar, pelos tokens processados nas conversas com a IA.</p>
+        </div>
+        <div class="card">
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-msg"/></svg> Na prática</span>
+          <span class="value num">até ~50¢<small> por conversa</small></span>
+          <p>De poucos centavos numa interação simples a quase meio dólar em conversas longas e complexas.</p>
+        </div>
+        <div class="card">
+          <span class="chip warn">sem isenção</span>
+          <span class="value num">cobra sempre</span>
+          <p>Nenhum cenário zera esse medidor: os tokens contam com janela aberta e até em conversa vinda de anúncio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 · O que segue grátis -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="9 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>as brechas que sobram</p>
+      <h2 data-anim style="--d:.12s">Onde o medidor não chega.</h2>
+      <div class="cards c3" data-anim style="--d:.24s">
+        <div class="card">
+          <span class="chip free">grátis</span>
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-inbox"/></svg> Mensagens recebidas</span>
+          <p>Quando é o cliente quem escreve, nada entra na fatura. O medidor só gira nos envios da sua empresa.</p>
+        </div>
+        <div class="card">
+          <span class="chip free">grátis por 72h</span>
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg> Anúncio click-to-WhatsApp</span>
+          <p>Quando o cliente entra por um anúncio ou pelo botão do Facebook, a Meta isenta a entrega por 72 horas. Combustível para tráfego pago.</p>
+        </div>
+        <div class="card">
+          <span class="chip warn">atenção</span>
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg> Exceto a IA da Meta</span>
+          <p>O período gratuito vale para a entrega das mensagens; o processamento da IA da Meta continua girando o medidor de tokens.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · BRL -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="10 de 15">
+    <div class="inner">
+      <div class="split">
+        <div class="copy">
+          <p class="kicker" data-anim>faturamento em real</p>
+          <h2 data-anim style="--d:.12s">A fatura chega em reais. E com prazo final.</h2>
+          <ul class="facts" data-anim style="--d:.24s">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Desde <b>01/07/2026</b>, conta nova do Brasil já é cobrada em reais.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Valores definidos direto em real: <b>o câmbio sai da equação</b> da sua planilha.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>APIs de migração disponíveis desde <b>01/06/2026</b>.</span></li>
+            <li><svg class="icon" style="color:var(--risk)" aria-hidden="true"><use href="#i-x"/></svg><span>Depois de <b>30/06/2027</b>, conta fora do BRL fica bloqueada para envios.</span></li>
+          </ul>
+        </div>
+        <div data-anim style="text-align:center;--d:.3s">
+          <div class="giant num" aria-hidden="true">R$</div>
+          <p class="giant-cap">moeda obrigatória da conta brasileira</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 · Regras de preço -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="11 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>as regras do rate card</p>
+      <h2 data-anim style="--d:.12s">E a tarifa de estreia tende a ser a mais baixa da série.</h2>
+      <div class="cards c3" data-anim style="--d:.24s">
+        <div class="card">
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Preço por país</span>
+          <span class="value num">16 moedas</span>
+          <p>Cada mercado tem seu próprio rate card; no Brasil, os valores são definidos direto em reais.</p>
+        </div>
+        <div class="card">
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg> Desconto por volume</span>
+          <span class="value num">só 2 categorias</span>
+          <p>Os degraus de desconto existem só para utilidade e autenticação, somados entre todas as contas do portfólio. Serviço paga tarifa cheia em qualquer volume.</p>
+        </div>
+        <div class="card">
+          <span class="label"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg> Reajustes</span>
+          <span class="value num">até 4× /ano</span>
+          <p>As revisões caem no primeiro dia de cada trimestre civil, e a Meta avisa com pelo menos 30 dias de antecedência.</p>
+        </div>
+      </div>
+      <p class="foot-note" data-anim style="--d:.36s">Quem estrutura a operação agora trava eficiência <b>antes</b> de qualquer reajuste.</p>
+    </div>
+  </section>
+
+  <!-- 12 · Três caminhos -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="12 de 15">
+    <div class="inner">
+      <p class="kicker" data-anim>leve os valores que você acabou de simular</p>
+      <h2 data-anim style="--d:.12s">Três jeitos de encarar outubro.</h2>
+      <div class="cards c3">
+        <div class="card strat" data-anim style="--d:.2s">
+          <span class="label">Caminho 1</span>
+          <h3 style="font-size:1.1rem">Tudo pela API oficial</h3>
+          <span class="value num" id="cmpOficial">R$ 2.100<small> /mês</small></span>
+          <ul>
+            <li class="ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Selo verificado, anúncios que caem direto no chat e garantia de entrega.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg><span>Paga cada ida e volta da conversa, sem desconto.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg><span>E fica exposto aos reajustes de até 4× ao ano.</span></li>
+          </ul>
+        </div>
+        <div class="card strat" data-anim style="--d:.3s">
+          <span class="label">Caminho 2</span>
+          <h3 style="font-size:1.1rem">Tudo por fora</h3>
+          <span class="value num">R$ 0<small> em tarifas da Meta</small></span>
+          <ul>
+            <li class="ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Nenhuma tarifa por mensagem.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg><span>Você abre mão do selo verificado, dos anúncios que caem no chat e de qualquer garantia de entrega da Meta.</span></li>
+            <li><svg class="icon" style="color:var(--risk)" aria-hidden="true"><use href="#i-x"/></svg><span>O número opera por conta e risco: pode ser bloqueado ou cair sem aviso.</span></li>
+          </ul>
+        </div>
+        <div class="card strat win" data-anim style="--d:.4s">
+          <span class="label green">Caminho 3 · recomendado</span>
+          <h3 style="font-size:1.1rem">Roteamento híbrido</h3>
+          <span class="value num green" id="cmpEco">R$ 2.100<small> economizados /mês</small></span>
+          <ul>
+            <li class="ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Notificação, campanha e senha seguem na oficial, com selo e entrega garantida.</span></li>
+            <li class="ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>A conversa do dia a dia deixa de gerar tarifa.</span></li>
+            <li class="ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Oficial e alternativo lado a lado na mesma tela, com um único histórico por cliente.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 · Roteamento -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="13 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>quem vai por onde</p>
+      <h2 data-anim style="--d:.12s">O trilho certo para cada tipo de mensagem.</h2>
+      <div class="route" data-anim style="--d:.24s" role="table" aria-label="Roteamento recomendado por tipo de mensagem">
+        <div class="route-row" role="row"><span class="k" role="cell">Aviso de pedido, entrega e cobrança: o que não pode falhar</span><span class="v" role="cell">API oficial · utilidade</span></div>
+        <div class="route-row" role="row"><span class="k" role="cell">Senha de acesso e confirmação de identidade</span><span class="v" role="cell">API oficial · autenticação</span></div>
+        <div class="route-row" role="row"><span class="k" role="cell">Disparo promocional: entrada via anúncio ganha 72h isentas</span><span class="v" role="cell">API oficial · marketing</span></div>
+        <div class="route-row" role="row"><span class="k" role="cell">A conversa de venda inteira, do primeiro oi ao fechamento</span><span class="v" role="cell">canal não-oficial · <b>R$ 0</b></span></div>
+        <div class="route-row" role="row"><span class="k" role="cell">Sua própria IA respondendo clientes, sem tarifa por interação</span><span class="v" role="cell">sua IA · <b>R$ 0</b></span></div>
+      </div>
+      <p class="foot-note" data-anim style="--d:.36s"><b>Cartas na mesa:</b> sem selo verde e sem garantia de entrega da Meta, o canal não-oficial recebe apenas a conversa do dia a dia. O aviso que não pode falhar segue sempre pela API oficial. É transparência, não letra miúda.</p>
+    </div>
+  </section>
+
+  <!-- 14 · Checklist -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="14 de 15">
+    <div class="inner">
+      <p class="kicker" data-anim>de hoje até outubro</p>
+      <h2 data-anim style="--d:.12s">Seis movimentos para chegar no lucro.</h2>
+      <ol class="todo" data-anim style="--d:.24s">
+        <li><div><b>Levante seus números</b><p>Puxe do relatório a média de envios por conversa: é esse multiplicador que define o tamanho da primeira fatura de outubro.</p></div></li>
+        <li><div><b>Corte redundância da automação</b><p>Se o bot precisa de três mensagens para dizer uma coisa, consolide em uma: a R$ 0,035 por disparo, repetição vira despesa fixa.</p></div></li>
+        <li><div><b>Aposte nos formatos interativos</b><p>Quando o cliente escolhe numa lista em vez de explicar por texto, a triagem que renderia vários envios tarifados cabe em um só.</p></div></li>
+        <li><div><b>Revise contrato e preço</b><p>Quem revende atendimento (agência, SaaS, BPO) precisa definir agora de que lado do contrato essa nova linha de custo vai morar.</p></div></li>
+        <li><div><b>Adiante a migração para BRL</b><p>O prazo oficial é 30/06/2027, mas cruzar a data significa perder a capacidade de envio. Trate como pendência deste trimestre.</p></div></li>
+        <li><div><b>Separe os trilhos antes de outubro</b><p>Mova a conversa corrida para o canal não-oficial e reserve a API oficial ao que exige selo e garantia. É essa arquitetura que a Prisme monta com você.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 15 · Final -->
+  <section class="slide" role="group" aria-roledescription="slide" aria-label="15 de 15">
+    <div class="inner center">
+      <p class="kicker" data-anim>antes de 01/10/2026</p>
+      <h2 data-anim style="--d:.12s">Outubro vai chegar. A fatura também.</h2>
+      <div class="recap" data-anim style="--d:.24s">
+        <div><span class="k num">01/10/2026</span><span class="v">toda mensagem enviada passa a ser cobrada</span></div>
+        <div><span class="k num">R$ 0,0350</span><span class="v">por mensagem de serviço no Brasil, sem desconto</span></div>
+        <div><span class="k num">US$ 2 /1M</span><span class="v">tokens da IA da Meta, desde 01/08/2026</span></div>
+        <div><span class="k num">30/06/2027</span><span class="v">prazo final da migração para BRL</span></div>
+        <div><span class="k num green">R$ 0</span><span class="v">a conversa de venda quando o roteamento é bem feito</span></div>
+      </div>
+      <div class="actions" data-anim style="--d:.36s">
+        <a class="btn btn-white" data-link="plano" href="https://chatbot.prismeapp.com.br" target="_blank" rel="noopener">Montar meu plano com a Prisme</a>
+        <a class="btn btn-line" data-link="youtube" href="https://www.youtube.com/@fazqvende" target="_blank" rel="noopener">Acompanhar o Faz q Vende</a>
+      </div>
+      <p class="srcs" data-anim style="--d:.44s">fontes · <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" rel="noopener" target="_blank">developers.facebook.com/…/whatsapp/pricing</a></p>
+      <p class="legal" data-anim style="--d:.5s">Material educativo de Prisme Sales e Faz q Vende, sem afiliação com a Meta Platforms, Inc. Valores conforme tabela pública da Meta para o Brasil, sujeitos a reajuste. As projeções do simulador são exemplos, não proposta comercial.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="hud-bottom">
+  <span class="counter num" id="counter">01 / 15</span>
+  <nav class="socials" aria-label="Redes e site">
+    <!-- TODO: confirmar handle do Instagram do Faz q Vende -->
+    <a href="https://www.instagram.com/fazqvende" data-link="instagram" target="_blank" rel="noopener" aria-label="Instagram do Faz q Vende"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg></a>
+    <a href="https://www.youtube.com/@fazqvende" data-link="youtube" target="_blank" rel="noopener" aria-label="YouTube do Faz q Vende"><svg class="icon" aria-hidden="true"><use href="#i-yt"/></svg></a>
+    <a href="https://prismeapp.com.br" data-link="prisme" target="_blank" rel="noopener" aria-label="Site da Prisme"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></a>
+  </nav>
+  <div class="navbtns">
+    <button id="prev" aria-label="Slide anterior"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <button id="next" aria-label="Próximo slide"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============ Config de links ============ */
+  var LINKS = {
+    whatsapp: 'https://wa.me/5524992592320?text=' + encodeURIComponent('Quero preparar minha operação de WhatsApp para a cobrança de outubro/2026.'),
+    youtube:  'https://www.youtube.com/@fazqvende',
+    instagram:'https://www.instagram.com/fazqvende', /* TODO: confirmar handle */
+    prisme:   'https://prismeapp.com.br',
+    plano:    'https://chatbot.prismeapp.com.br'
+  };
+  document.querySelectorAll('[data-link]').forEach(function(a){
+    var k = a.getAttribute('data-link');
+    if (LINKS[k]) { a.href = LINKS[k]; a.target = '_blank'; a.rel = 'noopener'; }
+  });
+
+  var mqReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var RATE = 0.035; /* R$ por mensagem de serviço, tabela Meta Brasil */
+
+  function money(v, dec){
+    if (dec === undefined) dec = v >= 1000 ? 0 : 2;
+    return 'R$ ' + v.toLocaleString('pt-BR', {minimumFractionDigits:dec, maximumFractionDigits:dec});
+  }
+  var fmtInt = new Intl.NumberFormat('pt-BR');
+
+  /* tween com cancelamento: um rAF por elemento */
+  function tween(el, from, to, dur, fmt){
+    if (el._raf) { cancelAnimationFrame(el._raf); el._raf = null; }
+    if (mqReduced.matches) { el.textContent = fmt(to); return; }
+    var t0 = null;
+    function step(ts){
+      if (!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(from + (to - from) * e);
+      el._raf = p < 1 ? requestAnimationFrame(step) : null;
+    }
+    el._raf = requestAnimationFrame(step);
+  }
+
+  /* ============ Motor de slides ============ */
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var N = slides.length;
+  var counter = document.getElementById('counter');
+  var progress = document.getElementById('progress');
+  var announcer = document.getElementById('announcer');
+  var btnPrev = document.getElementById('prev');
+  var btnNext = document.getElementById('next');
+  var cur = -1;
+  var heroDone = false;
+
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+
+  function go(i){
+    i = Math.max(0, Math.min(N - 1, i));
+    if (i === cur) return;
+    if (cur >= 0) slides[cur].classList.remove('active');
+    cur = i;
+    slides[cur].classList.add('active');
+    counter.textContent = pad(cur + 1) + ' / ' + pad(N);
+    progress.style.width = ((cur + 1) / N * 100) + '%';
+    btnPrev.disabled = cur === 0;
+    btnNext.disabled = cur === N - 1;
+    var h = slides[cur].querySelector('h1, h2');
+    announcer.textContent = 'Slide ' + (cur + 1) + ' de ' + N + (h ? ': ' + h.textContent : '');
+    try { history.replaceState(null, '', '#' + (cur + 1)); } catch (e) {}
+    onEnter(cur);
+  }
+  function next(){ go(cur + 1); }
+  function prev(){ go(cur - 1); }
+
+  btnNext.addEventListener('click', next);
+  btnPrev.addEventListener('click', prev);
+
+  document.addEventListener('keydown', function(ev){
+    var t = ev.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
+    switch (ev.key) {
+      case 'ArrowRight': case 'PageDown': case ' ': ev.preventDefault(); next(); break;
+      case 'ArrowLeft': case 'PageUp': ev.preventDefault(); prev(); break;
+      case 'Home': ev.preventDefault(); go(0); break;
+      case 'End': ev.preventDefault(); go(N - 1); break;
+    }
+  });
+
+  /* swipe horizontal (ignora sliders) */
+  var tx = null, ty = null;
+  document.addEventListener('touchstart', function(ev){
+    if (ev.target.closest('input[type=range]')) { tx = null; return; }
+    tx = ev.touches[0].clientX; ty = ev.touches[0].clientY;
+  }, {passive:true});
+  document.addEventListener('touchend', function(ev){
+    if (tx === null) return;
+    var dx = ev.changedTouches[0].clientX - tx;
+    var dy = ev.changedTouches[0].clientY - ty;
+    tx = null;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) { if (dx < 0) { next(); } else { prev(); } }
+  }, {passive:true});
+
+  /* ============ Cena do chat (slide 3) ============ */
+  var chat = document.querySelector('.chat');
+  var chatTimers = [];
+  var mCount = document.getElementById('mCount');
+  var mTotal = document.getElementById('mTotal');
+
+  function chatAt(ms, fn){ chatTimers.push(setTimeout(fn, ms)); }
+  function typingEl(n){ return chat.querySelector('[data-typing="' + n + '"]'); }
+  function bubbleEl(n){ return chat.querySelector('[data-b="' + n + '"]'); }
+
+  function chatCharge(n){
+    mCount.textContent = n;
+    tween(mTotal, (n - 1) * RATE, n * RATE, 600, function(v){ return money(v, 3); });
+    mTotal.classList.remove('pop');
+    void mTotal.offsetWidth; /* reinicia a animação */
+    mTotal.classList.add('pop');
+  }
+
+  function chatReset(){
+    chat.classList.remove('cycling');
+    chat.querySelectorAll('.bubble.show, .brow.show').forEach(function(el){ el.classList.remove('show'); });
+    chat.querySelectorAll('.typing').forEach(function(el){ el.classList.remove('show'); });
+    mCount.textContent = '0';
+    mTotal.textContent = money(0, 3);
+  }
+
+  function chatStop(){
+    chatTimers.forEach(clearTimeout);
+    chatTimers = [];
+    if (mTotal._raf) { cancelAnimationFrame(mTotal._raf); mTotal._raf = null; }
+    chat.classList.remove('playing', 'cycling');
+    chat.querySelectorAll('.typing').forEach(function(el){ el.classList.remove('show'); });
+    mCount.textContent = '3';
+    mTotal.textContent = money(3 * RATE, 3);
+  }
+
+  function chatPlay(){
+    chatStop();
+    if (mqReduced.matches) return; /* estado final estático */
+    chat.classList.add('playing');
+    chatReset();
+
+    /* roteiro: digitação proporcional ao tamanho da mensagem,
+       pausa de leitura de ~1s, selo + medidor 380ms após a bolha */
+    var script = [
+      { at:  400, typingFor: 1200, charge: 0 }, /* cliente pergunta */
+      { at: 2600, typingFor: 1100, charge: 1 }, /* resposta + 1ª tarifa */
+      { at: 4800, typingFor: 1100, charge: 2 }, /* proposta + 2ª tarifa */
+      { at: 6900, typingFor:  600, charge: 0 }, /* cliente: "Manda!" */
+      { at: 8400, typingFor: 1050, charge: 3 }  /* link + 3ª tarifa */
+    ];
+    script.forEach(function(step, i){
+      chatAt(step.at, function(){ typingEl(i).classList.add('show'); });
+      chatAt(step.at + step.typingFor, function(){
+        typingEl(i).classList.remove('show');
+        bubbleEl(i).classList.add('show');
+        var brow = bubbleEl(i).querySelector('.brow');
+        if (brow && step.charge) chatAt(380, function(){ brow.classList.add('show'); chatCharge(step.charge); });
+      });
+    });
+
+    /* pausa de leitura da cena completa e reinício suave */
+    chatAt(13300, function(){ chat.classList.add('cycling'); });
+    chatAt(14000, chatPlay);
+  }
+
+  /* ============ Ações por slide ============ */
+  var heroPrice = document.getElementById('heroPrice');
+  var simSeen = false;
+
+  function onEnter(i){
+    if (i === 0 && !heroDone) {
+      heroDone = true;
+      tween(heroPrice, 0, RATE, 1300, function(v){ return money(v, 4); });
+    }
+    if (slides[i].querySelector('.sim') && !simSeen) {
+      simSeen = true;
+      last = {atd:0, mes:0, ano:0};
+      apply(true);
+    }
+    if (slides[i].querySelector('#cmpOficial')) {
+      syncCompare();
+    }
+    if (slides[i].contains(chat)) { chatPlay(); } else { chatStop(); }
+  }
+
+  /* ============ Simulador ============ */
+  var rMsgs = document.getElementById('rMsgs'),
+      rVol  = document.getElementById('rVol'),
+      outMsgs = document.getElementById('outMsgs'),
+      outVol  = document.getElementById('outVol'),
+      outAtd  = document.getElementById('outAtd'),
+      outMes  = document.getElementById('outMes'),
+      outAno  = document.getElementById('outAno'),
+      cmpOficial = document.getElementById('cmpOficial'),
+      cmpEco  = document.getElementById('cmpEco'),
+      presets = document.querySelectorAll('.presets button');
+
+  /* escala log: s(0-100) -> ~100..200.000, 2 algarismos significativos */
+  function sliderToVol(s){
+    var v = 100 * Math.pow(2000, s / 100);
+    var mag = Math.pow(10, Math.floor(Math.log10(v)) - 1);
+    return Math.round(v / mag) * mag;
+  }
+  /* inversa exata (o slider usa step="any", então o round-trip fecha) */
+  function volToSlider(v){
+    return 100 * Math.log(v / 100) / Math.log(2000);
+  }
+
+  var last = {atd:0, mes:0, ano:0};
+  function currentMes(){
+    return (+rMsgs.value) * RATE * sliderToVol(+rVol.value);
+  }
+  function apply(animate){
+    var msgs = +rMsgs.value;
+    var vol = sliderToVol(+rVol.value);
+    var atd = msgs * RATE;
+    var mes = atd * vol;
+    var ano = mes * 12;
+
+    outMsgs.textContent = msgs;
+    outVol.textContent = fmtInt.format(vol);
+    rVol.setAttribute('aria-valuetext', fmtInt.format(vol) + ' conversas por mês');
+    presets.forEach(function(b){ b.setAttribute('aria-pressed', String(+b.dataset.preset === vol)); });
+
+    if (animate && !mqReduced.matches){
+      tween(outAtd, last.atd, atd, 500, function(v){ return money(v, 2); });
+      tween(outMes, last.mes, mes, 700, function(v){ return money(v); });
+      tween(outAno, last.ano, ano, 900, function(v){ return money(v); });
+    } else {
+      outAtd.textContent = money(atd, 2);
+      outMes.textContent = money(mes);
+      outAno.textContent = money(ano);
+    }
+    last = {atd:atd, mes:mes, ano:ano};
+    syncCompare();
+  }
+  function syncCompare(){
+    var mes = currentMes();
+    cmpOficial.innerHTML = money(mes) + '<small> /mês</small>';
+    cmpEco.innerHTML = money(mes) + '<small> economizados /mês</small>';
+  }
+
+  rMsgs.addEventListener('input', function(){ apply(false); });
+  rVol.addEventListener('input', function(){ apply(false); });
+  presets.forEach(function(b){
+    b.addEventListener('click', function(){
+      rVol.value = volToSlider(+b.dataset.preset);
+      apply(true);
+    });
+  });
+  apply(false);
+
+  /* ============ Boot (hash #1..#15) ============ */
+  var start = parseInt((location.hash || '').replace('#',''), 10);
+  go(isNaN(start) ? 0 : start - 1);
+})();
+</script>
+</body>
+</html>
